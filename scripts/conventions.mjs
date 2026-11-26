@@ -28,6 +28,7 @@ export const DEPOTS = {
   'pieux': 'pieux',
   'poinconnement': 'poinconnement',
   'poutres-continues': 'beam',
+  'radier': 'radier',
   'schema': 'schema-statique',
   'section-uls': 'section-uls',
   'sections-ec3': 'sections-ec3',

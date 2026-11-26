@@ -55,6 +55,7 @@ const OUTILS_EXTERNES = {
   talus:        "https://henri421.github.io/stabilite-talus/",
   renforce:     "https://henri421.github.io/sol-renforce/",
   pieux:        "https://henri421.github.io/pieux/",
+  radier:       "https://henri421.github.io/radier/",
   maconnerie:   "https://henri421.github.io/maconnerie/",
   parois:       "https://henri421.github.io/parois/",
   silo:         "https://henri421.github.io/silo/",
@@ -65,7 +66,7 @@ const OUTILS_EXTERNES = {
  * autres restent en francais : la page anglaise y renvoie quand meme, en le
  * signalant.
  */
-const AVEC_ANGLAIS = new Set(["sectionUls","stm","poinconnement","assemblages","poutres","climat","ancrages","colonne","sectionsEc3","combinaisons","interface","equilibre","mur","semelles","talus","renforce","pieux","maconnerie","parois","silo"]);
+const AVEC_ANGLAIS = new Set(["sectionUls","stm","poinconnement","assemblages","poutres","climat","ancrages","colonne","sectionsEc3","combinaisons","interface","equilibre","mur","semelles","talus","renforce","pieux","radier","maconnerie","parois","silo"]);
 const adresse = cle => (EN && AVEC_ANGLAIS.has(cle) ? OUTILS_EXTERNES[cle] + "en/" : OUTILS_EXTERNES[cle]);
 
 /*
@@ -110,6 +111,7 @@ const GROUPES = [
       {"nom": T("Stabilité de talus","Slope stability"), "court": T("Bishop, cercle critique","Bishop, critical circle"), "href": adresse("talus"), "icone": "icones/talus.svg", "long": T("Stabilité générale d'un talus, d'un déblai ou d'un remblai par la méthode de Bishop selon l'EN 1997, deux générations : recherche du cercle critique par combinaison, couches drainées et non drainées, ligne piézométrique, surcharges en bande. Profil ANB 2022 au choix. Coupe à l'échelle et tableau des tranches.","Overall stability of a slope, cutting or embankment by Bishop's method to EN 1997, both generations: critical circle search per combination, drained and undrained layers, piezometric line, strip surcharges. Belgian ANB 2022 profile available. Section to scale and slice table.")},
       {"nom": T("Mur en sol renforcé","Reinforced soil wall"), "court": T("Feuillards ou géosynthétiques","Steel strips or geosynthetics"), "href": adresse("renforce"), "icone": "icones/sol-renforce.svg", "long": T("Mur vertical en sol renforcé selon l'EN 1997 et l'EN 1990, deux générations : rupture et arrachement de chaque lit (gravité cohérente pour l'acier, corrosion comprise ; coin de Rankine pour les géosynthétiques), glissement, portance, basculement, excentricité, et stabilité générale par Bishop avec les forces des armatures. Coupe à l'échelle et tableau des lits.","Vertical reinforced soil wall to EN 1997 and EN 1990, both generations: rupture and pull-out of each layer (coherent gravity for steel, corrosion included; Rankine wedge for geosynthetics), sliding, bearing, overturning, eccentricity, and overall stability by Bishop with the reinforcement forces. Section to scale and layer table.")},
       {"nom": T("Pieux","Piles"), "court": T("Axial, groupe, frottement négatif","Axial, group, downdrag"), "href": adresse("pieux"), "icone": "icones/pieux.svg", "long": T("Pieu sous charge axiale et groupe sous semelle rigide, EN 1997 des deux générations : compression, traction, frottement négatif, rupture en bloc et rendement, tassement simple. q_b et q_s saisis par couche et par profil.","Pile under axial load and group under a rigid cap, EN 1997 both generations: compression, tension, downdrag, block failure and efficiency, simple settlement. q_b and q_s entered per layer and per profile.")},
+      {"nom": T("Radier","Raft"), "court": T("Radier sur ressorts, Wood-Armer","Raft on springs, Wood-Armer"), "href": adresse("radier"), "icone": "icones/radier.svg", "long": T("Radier rectangulaire sur ressorts de Winkler avec décollement, en éléments finis de plaque : tassements, pression du sol, distorsion entre poteaux et moments de calcul de Wood-Armer (EN 1997-3, 5.5.6 et annexe B.14).","Rectangular raft on Winkler springs with uplift, plate finite elements: settlements, ground pressure, distortion between columns and Wood-Armer design moments (EN 1997-3, 5.5.6 and Annex B.14).")},
       {"nom": T("Parois","Embedded walls"), "court": T("Palplanches, berlinoises, parois moulées","Sheet piles, soldier piles, diaphragm walls"), "href": adresse("parois"), "icone": "icones/parois.svg", "long": T("Paroi de soutènement encastrée par équilibre limite, EN 1997 des deux générations : console ou appuis multiples (tirants, butons, inclinés, efforts imposés), encastrement du pied réglable, fiche minimale, redistributions, charges variées. Diagrammes q, V, M et déplacement w, efforts des appuis et des liernes.","Embedded retaining wall by limit equilibrium, EN 1997 both generations: cantilever or multiple supports (anchors, struts, inclined, imposed forces), adjustable toe fixity, minimum embedment, redistributions, varied loads. q, V, M and displacement w diagrams, support and waler forces.")},
       // Le mur en L releve aussi de l'EN 1997 (audit I12) : simple renvoi,
       // compte une seule fois dans les totaux.
@@ -785,7 +787,7 @@ const APPS_FEUILLES = {
   combinaisons:"combinaisons-actions", equilibre:"equilibre-statique", interface:"cisaillement-interface",
   semelles:"fondations-superficielles", talus:"stabilite-talus", mur:"mur-en-l", stm:"MBT",
   sectionUls:"section-uls", poinconnement:"poinconnement", assemblages:"assemblages-ec3", poutres:"beam",
-  climat:"charges-climatiques", ancrages:"dispositions-constructives", colonne:"colonne_ec2", sectionsEc3:"sections-ec3", renforce:"sol-renforce", schema:"schema-statique", regard:"regard", pieux:"pieux", maconnerie:"maconnerie", silo:"silo",
+  climat:"charges-climatiques", ancrages:"dispositions-constructives", colonne:"colonne_ec2", sectionsEc3:"sections-ec3", renforce:"sol-renforce", schema:"schema-statique", regard:"regard", pieux:"pieux", radier:"radier", maconnerie:"maconnerie", silo:"silo",
 };
 // Calculees a la demande (la page des projets les lit), pas au chargement.
 window.aedAppsFeuilles = () => Object.entries(APPS_FEUILLES).map(([cle, app])=>{
