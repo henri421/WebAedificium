@@ -11,6 +11,7 @@ export const DEPOTS = {
   'aedificium-ui': 'aedificium-ui',
   'sol-ec7': 'sol-ec7',
   'assemblages-ec3': 'assemblages-ec3',
+  'Cnom': 'Cnom',
   'charges-climatiques': 'charges-climatiques',
   'cisaillement-interface': 'cisaillement-interface',
   'colonne-ec2': 'colonne_ec2',
