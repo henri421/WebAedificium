@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 export const DEPOTS = {
   'aedificium-ui': 'aedificium-ui',
   'sol-ec7': 'sol-ec7',
+  'beton-ec2': 'beton-ec2',
   'assemblages-ec3': 'assemblages-ec3',
   'Cnom': 'Cnom',
   'charges-climatiques': 'charges-climatiques',

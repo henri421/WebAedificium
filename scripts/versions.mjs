@@ -14,7 +14,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 export const COMPTE = 'henri421';
-export const BIBLIOTHEQUES = ['aedificium-ui', 'section-uls', 'sections-ec3', 'dispositions-constructives', 'equilibre-statique', 'sol-ec7'];
+export const BIBLIOTHEQUES = ['aedificium-ui', 'section-uls', 'sections-ec3', 'dispositions-constructives', 'equilibre-statique', 'sol-ec7', 'beton-ec2'];
 
 /** Noms de depots tires des adresses de OUTILS_EXTERNES. */
 export function depotsDuHub(sourceHub) {
