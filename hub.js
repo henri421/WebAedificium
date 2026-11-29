@@ -25,6 +25,7 @@ const PAGES = {
   accueil:     { title:T("Accueil","Home"),                                            render:v=>renderTableau(v,null) },
   fissuration: { title:T("Armature minimale de fissuration","Minimum crack-control reinforcement"), render:renderFissuration },
   projets:     { title:T("Mes projets","My projects"),                                 render:renderProjets },
+  chantier:    { title:T("Chantier","Work in progress"),                                render:v=>renderChantier(v) },
 };
 
 /*
@@ -133,7 +134,8 @@ const enFrancais = o => (EN && o.fr ? ` <small>(French only)</small>` : "");
 function buildMenu(){
   const m=$("menu");
   let h=`<a class="item" href="#accueil" data-route="accueil">${T("Accueil","Home")}</a>`
-    + `<a class="item" href="#projets" data-route="projets">${T("Mes projets","My projects")}</a>`;
+    + `<a class="item" href="#projets" data-route="projets">${T("Mes projets","My projects")}</a>`
+    + `<a class="item" href="#chantier" data-route="chantier">${T("Chantier : état des outils","Work in progress: tools status")}</a>`;
   GROUPES.forEach(g=>{
     h+=`<div class="menu-group"><a class="menu-group-lbl" href="#${g.id}" data-route="${g.id}">${g.num} · ${g.titre}</a></div>`;
     g.outils.forEach(o=>{

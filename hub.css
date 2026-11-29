@@ -252,6 +252,13 @@
   th{background:var(--surface-appui);color:var(--texte-doux)}
   td.l,th.l{text-align:left}
   caption{text-align:left;color:var(--texte-faible);padding:10px 0 6px}
+  .table-defile{overflow-x:auto;margin:0 0 18px}
+  .chantier td{vertical-align:top;line-height:1.35}
+  .chantier td.l{min-width:9rem}
+  .etat{white-space:nowrap;padding:1px 6px;border-radius:var(--rayon-petit);border:1px solid var(--bordure)}
+  .etat-ok{color:var(--ok,#2f6b3a)}
+  .etat-prevu{color:var(--alerte,#8a5a00)}
+  .etat-cours{color:var(--texte-doux)}
 
   .foot{border-top:1px solid var(--bordure);padding:18px 0 40px;color:var(--texte-doux);font-size:.8rem;line-height:1.5;margin-top:22px}
   .foot b{color:var(--texte)}

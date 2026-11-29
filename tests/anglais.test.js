@@ -68,6 +68,7 @@ function monter(langue, hash) {
   window.document = document;
   vm.createContext(contexte);
   vm.runInContext(lire('asmin.js'), contexte, { filename: 'asmin.js' });
+  vm.runInContext(lire('chantier.js'), contexte, { filename: 'chantier.js' });
   vm.runInContext(lire('hub.js'), contexte, { filename: 'hub.js' });
   return { vue, element, contexte, elements };
 }
@@ -77,7 +78,7 @@ function affichage(m) {
   return [m.vue.innerHTML, m.element('menu').innerHTML, ...[...m.elements.values()].map(e => e.innerHTML + ' ' + e.textContent), m.contexte.document.title].join('\n');
 }
 
-const ROUTES = ['accueil', 'en1990', 'en1991', 'en1992', 'en1993', 'en1996', 'en1997', 'outils', 'fissuration'];
+const ROUTES = ['accueil', 'en1990', 'en1991', 'en1992', 'en1993', 'en1996', 'en1997', 'outils', 'fissuration', 'chantier'];
 const LISTES = ['s', 'mode', 'methode', 'convK', 'sigsMode', 'cas'];
 
 test('page anglaise : meme squelette, langue, chemins, lien FR', () => {
