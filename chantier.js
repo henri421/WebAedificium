@@ -17,48 +17,49 @@ const A_FAIRE = ["À faire", "To do"];
 const FAIT = ["Fait", "Done"];
 const EN_COURS = ["En cours", "In progress"];
 const NON = ["Non", "No"];
+const G2_PREVUE = ["Non, prévue", "No, planned"];
 const OUI = ["Oui, bascule sans ressaisie", "Yes, switch without re-entry"];
 const RIEN = ["—", "—"];
 
 /*
  * Outils publies. Colonnes : nom, norme, etat, 2e generation, classeur Excel,
- * verification independante, logiciel tiers, prochains changements.
+ * verification independante, verifie par un tiers (oui ou non), prochains changements.
  */
 const CHANTIER_OUTILS = [
-  [["Combinaisons d'actions", "Combinations of actions"], "EN 1990", "ok", ["Non (EN 1990:2023 prévue)", "No (EN 1990:2023 planned)"], RIEN,
+  [["Combinaisons d'actions", "Combinations of actions"], "EN 1990", "ok", G2_PREVUE, RIEN,
     ["Calcul à la main", "Hand calculation"], RIEN, RIEN],
-  [["Équilibre statique", "Static equilibrium"], "EN 1990", "ok", NON, FAIT,
+  [["Équilibre statique", "Static equilibrium"], "EN 1990", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main (mur poids)", "Hand calculation (gravity wall)"], RIEN, RIEN],
-  [["Neige et vent", "Snow and wind"], "EN 1991", "prevu", NON, A_FAIRE,
+  [["Neige et vent", "Snow and wind"], "EN 1991", "prevu", G2_PREVUE, A_FAIRE,
     ["Calcul à la main (halle courante)", "Hand calculation (standard hall)"], RIEN, ["Classeur Excel", "Excel workbook"]],
-  [["Silos", "Silos"], "EN 1991-4", "prevu", NON, A_FAIRE,
+  [["Silos", "Silos"], "EN 1991-4", "prevu", G2_PREVUE, A_FAIRE,
     ["8 cas recalculés par un script indépendant", "8 cases recomputed by an independent script"], RIEN, ["Classeur Excel", "Excel workbook"]],
-  [["Vérification de sections", "Section check"], "EN 1992", "prevu", NON, FAIT,
-    ["Protocole de comparaison écrit", "Comparison protocol written"], ["VCASLU : cas prêts, comparaison à faire", "VCASLU: cases ready, comparison to do"],
+  [["Vérification de sections", "Section check"], "EN 1992", "prevu", G2_PREVUE, FAIT,
+    ["Protocole de comparaison écrit", "Comparison protocol written"], NON,
     ["État fissuré : dire d'abord si la section fissure, M_cr, inerties homogénéisées I et II, diagrammes des contraintes", "Cracked state: first say whether the section cracks, M_cr, transformed inertias I and II, stress diagrams"]],
-  [["Poutres continues", "Continuous beams"], "EN 1992 · EN 1993", "ok", NON, FAIT,
+  [["Poutres continues", "Continuous beams"], "EN 1992 · EN 1993", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main (deux cas)", "Hand calculation (two cases)"], RIEN, RIEN],
-  [["Colonne EC2", "EC2 column"], "EN 1992", "cours", NON, EN_COURS,
+  [["Colonne EC2", "EC2 column"], "EN 1992", "cours", G2_PREVUE, EN_COURS,
     ["Calcul à la main (poteau 400), courbe N-M de référence figée", "Hand calculation (400 column), frozen reference N-M curve"], RIEN, ["Classeur Excel", "Excel workbook"]],
-  [["Poinçonnement", "Punching shear"], "EN 1992", "cours", ["Non (module sans équivalent direct en 2023)", "No (no direct 2023 counterpart)"], EN_COURS,
-    ["Tests unitaires calculés à la main", "Hand-calculated unit tests"], ["SCIA : fiche de cas prête, résultats attendus", "SCIA: case sheet ready, results awaited"], ["Classeur Excel", "Excel workbook"]],
+  [["Poinçonnement", "Punching shear"], "EN 1992", "cours", G2_PREVUE, EN_COURS,
+    ["Tests unitaires calculés à la main", "Hand-calculated unit tests"], NON, ["Classeur Excel", "Excel workbook"]],
   [["Cisaillement à l'interface", "Shear at the interface"], "EN 1992", "ok", OUI, FAIT,
     ["Calcul à la main (prédalle)", "Hand calculation (precast plank)"], RIEN, RIEN],
-  [["Ancrages et recouvrements", "Anchorage and laps"], "EN 1992", "prevu", NON, A_FAIRE,
+  [["Ancrages et recouvrements", "Anchorage and laps"], "EN 1992", "prevu", G2_PREVUE, A_FAIRE,
     ["Calcul à la main (HA16, C25/30)", "Hand calculation (H16, C25/30)"], RIEN, ["Classeur Excel", "Excel workbook"]],
-  [["Enrobage et classes d'exposition", "Cover and exposure classes"], "EN 1992", "ok", NON, RIEN, RIEN, RIEN, RIEN],
-  [["Bielle-tirant", "Strut-and-tie"], "EN 1992", "prevu", NON, EN_COURS, RIEN, RIEN,
+  [["Enrobage et classes d'exposition", "Cover and exposure classes"], "EN 1992", "ok", G2_PREVUE, RIEN, RIEN, RIEN, RIEN],
+  [["Bielle-tirant", "Strut-and-tie"], "EN 1992", "prevu", G2_PREVUE, EN_COURS, RIEN, RIEN,
     ["Solveur qui n'exige plus de diagonales sans effort (degrés de liberté), exemples publiés, champs de contraintes", "Solver that no longer needs zero-force diagonals (degrees of freedom), published examples, stress fields"]],
-  [["Armature minimale de fissuration", "Minimum crack-control reinforcement"], "EN 1992", "ok", NON, RIEN,
+  [["Armature minimale de fissuration", "Minimum crack-control reinforcement"], "EN 1992", "ok", G2_PREVUE, RIEN,
     ["Tests du hub", "Hub tests"], RIEN, RIEN],
-  [["Sections acier", "Steel sections"], "EN 1993", "ok", ["Non (EN 1993-1-1:2022 non codée)", "No (EN 1993-1-1:2022 not coded)"], FAIT,
+  [["Sections acier", "Steel sections"], "EN 1993", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main, catalogue publié (HEB 200, IPE 300)", "Hand calculation, published catalogue (HEB 200, IPE 300)"], RIEN,
     ["M_cr cité ENV 1993-1-1 annexe F et cas de chargement en premier : fait le 29/11", "M_cr cited as ENV 1993-1-1 Annex F and load case first: done on 29 Nov"]],
-  [["Assemblages soudés et boulonnés", "Welded and bolted joints"], "EN 1993", "prevu", NON, A_FAIRE,
+  [["Assemblages soudés et boulonnés", "Welded and bolted joints"], "EN 1993", "prevu", G2_PREVUE, A_FAIRE,
     ["Calcul à la main (cas de cours)", "Hand calculation (course cases)"], RIEN, ["Classeur Excel", "Excel workbook"]],
-  [["Regards en maçonnerie", "Masonry manholes"], "EN 1996", "ok", NON, RIEN, RIEN, RIEN, RIEN],
-  [["Murs en maçonnerie", "Masonry walls"], "EN 1996", "ok", NON, FAIT,
-    ["Tests unitaires calculés à la main", "Hand-calculated unit tests"], ["MB : fiche de cas prête, résultats attendus", "MB: case sheet ready, results awaited"], RIEN],
+  [["Regards en maçonnerie", "Masonry manholes"], "EN 1996", "ok", G2_PREVUE, RIEN, RIEN, RIEN, RIEN],
+  [["Murs en maçonnerie", "Masonry walls"], "EN 1996", "ok", G2_PREVUE, FAIT,
+    ["Tests unitaires calculés à la main", "Hand-calculated unit tests"], NON, RIEN],
   [["Fondations superficielles", "Shallow foundations"], "EN 1997", "prevu", OUI, A_FAIRE,
     ["Exemple JRC 2013 A.3, en partie (N_q, N_γ)", "JRC 2013 example A.3, in part (N_q, N_γ)"], RIEN, ["Classeur Excel", "Excel workbook"]],
   [["Stabilité de talus", "Slope stability"], "EN 1997", "prevu", OUI, A_FAIRE,
@@ -70,7 +71,7 @@ const CHANTIER_OUTILS = [
   [["Radier", "Raft"], "EN 1997", "ok", OUI, RIEN, RIEN, RIEN, RIEN],
   [["Parois", "Embedded walls"], "EN 1997", "prevu", OUI, A_FAIRE,
     ["Exemples publiés JRC 2013 A.6 et A.7, cas d'école (palplanches)", "Published examples JRC 2013 A.6 and A.7, textbook case (sheet piles)"],
-    ["GGU-Retain : fiche de cas prête, résultats attendus", "GGU-Retain: case sheet ready, results awaited"],
+    NON,
     ["Type de paroi au choix (berlinoise, pieux sécants, palplanches, paroi moulée) et vérification de la section de l'élément ; classeur Excel", "Choice of wall type (soldier pile, secant piles, sheet piles, diaphragm wall) and check of the element section; Excel workbook"]],
   [["Murs en L", "L-shaped walls"], "EN 1997 · EN 1992", "cours", OUI, EN_COURS,
     ["Cas d'école (talus, mur poids), cas de référence", "Textbook cases (sloping backfill, gravity wall), reference case"], RIEN,
@@ -105,7 +106,7 @@ function renderChantier(view) {
   const etat = (e) => `<span class="etat etat-${e}">${t(CHANTIER_ETATS[e])}</span>`;
   const outils = CHANTIER_OUTILS.map(([nom, norme, e, g2, xl, val, logi, suite]) =>
     `<tr><td class="l"><b>${t(nom)}</b></td><td class="l">${t(norme)}</td><td>${etat(e)}</td><td class="l">${t(g2)}</td>` +
-    `<td>${t(xl)}</td><td class="l">${t(val)}</td><td class="l">${t(logi)}</td><td class="l">${t(suite)}</td></tr>`).join("");
+    `<td>${t(xl)}</td><td class="l">${t(val)}</td><td>${t(logi === RIEN ? NON : logi)}</td><td class="l">${t(suite)}</td></tr>`).join("");
   const prevues = CHANTIER_PREVUES.map(([nom, norme, contenu, ou]) =>
     `<tr><td class="l"><b>${t(nom)}</b></td><td class="l">${t(norme)}</td><td class="l">${t(contenu)}</td><td class="l">${t(ou)}</td></tr>`).join("");
   view.innerHTML = `
@@ -119,7 +120,7 @@ function renderChantier(view) {
         <thead><tr>
           <th class="l">${EN ? "Tool" : "Outil"}</th><th class="l">${EN ? "Standard" : "Norme"}</th><th>${EN ? "State" : "État"}</th>
           <th class="l">${EN ? "2nd generation" : "2<sup>e</sup> génération"}</th><th>${EN ? "Excel workbook" : "Classeur Excel"}</th>
-          <th class="l">${EN ? "Independent check" : "Vérification indépendante"}</th><th class="l">${EN ? "Third-party software" : "Logiciel tiers"}</th>
+          <th class="l">${EN ? "Independent check" : "Vérification indépendante"}</th><th>${EN ? "Checked by a third party" : "Vérifié par un tiers"}</th>
           <th class="l">${EN ? "Next changes" : "Prochains changements"}</th>
         </tr></thead>
         <tbody>${outils}</tbody>
@@ -133,7 +134,7 @@ function renderChantier(view) {
         <tbody>${prevues}</tbody>
       </table></div>
       <p class="foot">${EN
-        ? "Third-party software: case sheets are prepared by us, then entered in the software by the user; a tool is called validated only once the results are back."
-        : "Logiciel tiers : les fiches de cas sont préparées ici, puis saisies dans le logiciel par l'utilisateur ; un outil n'est dit validé qu'une fois les résultats revenus."}</p>
+        ? "Checked by a third party: compared with commercial software or by an outside engineer; a tool is marked yes only once the results are back. Every tool will take the 2nd generation of the Eurocodes."
+        : "Vérifié par un tiers : comparé à un logiciel du commerce ou par un ingénieur extérieur ; un outil n'est marqué oui qu'une fois les résultats revenus. Tous les outils accueilleront la 2<sup>e</sup> génération des Eurocodes."}</p>
     </div>`;
 }
