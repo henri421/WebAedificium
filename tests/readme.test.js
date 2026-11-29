@@ -1,4 +1,4 @@
-// README du hub genere depuis GROUPES (etape 10, D1 ; audit I1-I3) et renvoi EN 1997 du mur en L (D8, I12).
+// README du hub genere depuis GROUPES (etape 10, D1 ; audit I1-I3) et classement du mur en L sous EN 1997.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -25,12 +25,13 @@ test('chaque outil publie des GROUPES figure une fois dans le README', async () 
   assert.doesNotMatch(t, /Fondbis|fondbis/);
 });
 
-test('D8 : le mur en L est aussi range sous EN 1997, en simple renvoi', async () => {
+test('le mur en L est range sous EN 1997 seulement, avec le beton arme (retour du 29/11/2026)', async () => {
   const R = await charger();
-  const g = R.groupes().find((x) => x.id === 'en1997');
-  const mur = g.outils.find((o) => /mur-en-l/.test(o.href ?? ''));
-  assert.ok(mur, 'mur en L absent du groupe EN 1997');
-  assert.equal(mur.renvoi, true);
+  const avecMur = R.groupes().filter((x) => x.outils.some((o) => /mur-en-l/.test(o.href ?? '')));
+  assert.equal(avecMur.map((x) => x.id).join(','), 'en1997');
+  const mur = avecMur[0].outils.find((o) => /mur-en-l/.test(o.href ?? ''));
+  assert.ok(!mur.renvoi);
+  assert.match(R.texte(mur.long), /EN 1992-1-1/);
 });
 
 test('texte : indices et entites convertis, barres echappees', async () => {
