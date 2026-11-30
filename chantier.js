@@ -67,7 +67,7 @@ const CHANTIER_OUTILS = [
     ["Spencer, Morgenstern-Price, Janbu ; blocs, entrée-sortie, polyligne ; matériaux en polygones ; renforts (géosynthétiques, clous, tirants) : fait le 30/11", "Spencer, Morgenstern-Price, Janbu; blocks, entry-exit, polyline; polygon materials; reinforcements (geosynthetics, nails, anchors): done on 30 Nov"]],
   [["Mur en sol renforcé", "Reinforced soil wall"], "EN 1997", "ok", OUI, FAIT,
     ["Cas d'école (terre armée)", "Textbook case (reinforced earth)"], RIEN,
-    ["Lits libres (cote, longueur), crête quelconque (talus, bermes, coins d'essai), parement incliné jusqu'à 20° : fait le 30/11 ; pente renforcée à venir", "Free layers (level, length), arbitrary crest (slope, berms, trial wedges), battered facing up to 20°: done on 30 Nov; reinforced slope to come"]],
+    ["Lits libres (cote, longueur), crête quelconque (talus, bermes, coins d'essai), parement incliné jusqu'à 20° ; pente renforcée (cercles et blocs, Bishop, Spencer, Janbu) : fait le 30/11", "Free layers (level, length), arbitrary crest (slope, berms, trial wedges), battered facing up to 20°; reinforced slope (circles and blocks, Bishop, Spencer, Janbu): done on 30 Nov"]],
   [["Pieux", "Piles"], "EN 1997", "ok", OUI, FAIT,
     ["Exemple publié JRC 2013 A.8 (pieu foré, CPT)", "Published example JRC 2013 A.8 (bored pile, CPT)"], RIEN, RIEN],
   [["Radier", "Raft"], "EN 1997", "ok", OUI, RIEN, RIEN, RIEN, RIEN],
@@ -86,7 +86,7 @@ const CHANTIER_OUTILS = [
 /* Apps prevues, pas encore construites. Colonnes : nom, norme, contenu, ou en est-on. */
 const CHANTIER_PREVUES = [
   [["Bois", "Timber"], "EN 1995", ["Éléments, puis assemblages", "Members, then joints"], ["Fiche prête (priorité 1)", "Card ready (priority 1)"]],
-  [["Plancher mixte", "Composite floor"], "EN 1994", ["Poutre acier et dalle béton armé : acier, béton, connecteurs, effort de transfert, diagrammes de contraintes", "Steel beam and RC slab: steel, concrete, connectors, transfer force, stress diagrams"], ["Demandé le 29/11, à cadrer", "Requested on 29 Nov, to be scoped"]],
+  [["Plancher mixte", "Composite floor"], "EN 1994", ["Poutre acier et dalle béton armé : acier, béton, connecteurs, effort de transfert, diagrammes de contraintes", "Steel beam and RC slab: steel, concrete, connectors, transfer force, stress diagrams"], ["Noyau commencé le 30/11 (largeur efficace, moment plastique, goujons, connexion partielle) ; bac collaborant en cours", "Core started on 30 Nov (effective width, plastic moment, studs, partial connection); composite decking in progress"]],
   [["Charges", "Loads"], "EN 1991", ["Compositions de charges surfaciques, linéiques et ponctuelles", "Area, line and point load build-ups"], ["Vague V1", "Wave V1"]],
   [["Dalle unidirectionnelle", "One-way slab"], "EN 1992", ["Dalle continue, consoles, charges localisées", "Continuous slab, cantilevers, local loads"], ["Vague V1", "Wave V1"]],
   [["Linteau", "Lintel"], "EN 1992 · EN 1996", ["Travée isolée, effet de voûte, appui sur maçonnerie", "Single span, arching effect, bearing on masonry"], ["Vague V1", "Wave V1"]],
