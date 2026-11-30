@@ -74,7 +74,7 @@ const CHANTIER_OUTILS = [
   [["Parois", "Embedded walls"], "EN 1997", "prevu", OUI, FAIT,
     ["Exemples publiés JRC 2013 A.6 et A.7, cas d'école (palplanches)", "Published examples JRC 2013 A.6 and A.7, textbook case (sheet piles)"],
     NON,
-    ["Type de paroi au choix : paroi moulée vérifiée (EC2) le 30/11 ; pieux sécants en cours ; palplanches et blindage à venir", "Choice of wall type: diaphragm wall checked (EC2) on 30 Nov; secant piles in progress; sheet piles and lagging to come"]],
+    ["Type de paroi au choix : paroi moulée et pieux sécants (EC2), palplanches (EN 1993-5), blindage en béton projeté : fait le 30/11 ; blindage bois à venir", "Choice of wall type: diaphragm wall and secant piles (EC2), sheet piles (EN 1993-5), shotcrete lagging: done on 30 Nov; timber lagging to come"]],
   [["Murs en L", "L-shaped walls"], "EN 1997 · EN 1992", "ok", OUI, FAIT,
     ["Cas d'école (talus, mur poids), cas de référence", "Textbook cases (sloping backfill, gravity wall), reference case"], RIEN,
     ["Ferraillage dessiné, diagrammes M et V, armatures en aire ou en diamètre et espacement : fait le 30/11", "Reinforcement drawing, M and V diagrams, bars as area or diameter and spacing: done on 30 Nov"]],
