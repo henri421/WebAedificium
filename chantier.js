@@ -4,7 +4,7 @@
  * une paire [francais, anglais]. Charge AVANT hub.js (script classique) :
  * `renderChantier` est appelee par le routeur, une fois `EN` defini.
  */
-const CHANTIER_DATE = ["29/11/2026", "29 Nov 2026"];
+const CHANTIER_DATE = ["01/12/2026", "1 Dec 2026"];
 
 /* Etats : "ok" a jour, "prevu" changements prevus, "cours" travail en cours. */
 const CHANTIER_ETATS = {
@@ -54,7 +54,7 @@ const CHANTIER_OUTILS = [
     ["Tests du hub", "Hub tests"], RIEN, RIEN],
   [["Sections acier", "Steel sections"], "EN 1993", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main, catalogue publié (HEB 200, IPE 300)", "Hand calculation, published catalogue (HEB 200, IPE 300)"], RIEN,
-    ["M_cr cité ENV 1993-1-1 annexe F et cas de chargement en premier : fait le 29/11", "M_cr cited as ENV 1993-1-1 Annex F and load case first: done on 29 Nov"]],
+    ["M_cr selon le cas de chargement, les appuis dans le plan (encastrée, console) et les conditions d'extrémité (k, k_w), par éléments finis validés sur des solutions exactes : fait le 01/12", "M_cr from the load case, in-plane supports (fixed, cantilever) and end conditions (k, k_w), by finite elements checked against exact solutions: done on 1 Dec"]],
   [["Assemblages soudés et boulonnés", "Welded and bolted joints"], "EN 1993", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main (cas de cours)", "Hand calculation (course cases)"], RIEN, RIEN],
   [["Regards en maçonnerie", "Masonry manholes"], "EN 1996", "ok", G2_PREVUE, RIEN, RIEN, RIEN, RIEN],
@@ -70,7 +70,7 @@ const CHANTIER_OUTILS = [
     ["Lits libres (cote, longueur), crête quelconque (talus, bermes, coins d'essai), parement incliné jusqu'à 20° ; pente renforcée (cercles et blocs, Bishop, Spencer, Janbu) : fait le 30/11", "Free layers (level, length), arbitrary crest (slope, berms, trial wedges), battered facing up to 20°; reinforced slope (circles and blocks, Bishop, Spencer, Janbu): done on 30 Nov"]],
   [["Pieux", "Piles"], "EN 1997", "ok", OUI, FAIT,
     ["Exemple publié JRC 2013 A.8 (pieu foré, CPT)", "Published example JRC 2013 A.8 (bored pile, CPT)"], RIEN, RIEN],
-  [["Radier", "Raft"], "EN 1997", "ok", OUI, RIEN, RIEN, RIEN, RIEN],
+  [["Radier", "Raft"], "EN 1997", "ok", OUI, FAIT, RIEN, RIEN, RIEN],
   [["Parois", "Embedded walls"], "EN 1997", "prevu", OUI, FAIT,
     ["Exemples publiés JRC 2013 A.6 et A.7, cas d'école (palplanches)", "Published examples JRC 2013 A.6 and A.7, textbook case (sheet piles)"],
     NON,
@@ -86,7 +86,7 @@ const CHANTIER_OUTILS = [
 /* Apps prevues, pas encore construites. Colonnes : nom, norme, contenu, ou en est-on. */
 const CHANTIER_PREVUES = [
   [["Bois", "Timber"], "EN 1995", ["Éléments, puis assemblages", "Members, then joints"], ["Fiche prête (priorité 1)", "Card ready (priority 1)"]],
-  [["Plancher mixte", "Composite floor"], "EN 1994", ["Poutre acier et dalle béton armé : acier, béton, connecteurs, effort de transfert, diagrammes de contraintes", "Steel beam and RC slab: steel, concrete, connectors, transfer force, stress diagrams"], ["Noyau commencé le 30/11 (largeur efficace, moment plastique, goujons, connexion partielle) ; bac collaborant en cours", "Core started on 30 Nov (effective width, plastic moment, studs, partial connection); composite decking in progress"]],
+  [["Plancher mixte", "Composite floor"], "EN 1994", ["Poutre acier et dalle béton armé : acier, béton, connecteurs, effort de transfert, diagrammes de contraintes", "Steel beam and RC slab: steel, concrete, connectors, transfer force, stress diagrams"], ["Noyau terminé (largeur efficace, moment plastique, goujons, connexion partielle, bac collaborant, cisaillement longitudinal, ELS, phase de construction) ; application à faire", "Core done (effective width, plastic moment, studs, partial connection, composite decking, longitudinal shear, SLS, construction stage); application to do"]],
   [["Charges", "Loads"], "EN 1991", ["Compositions de charges surfaciques, linéiques et ponctuelles", "Area, line and point load build-ups"], ["Vague V1", "Wave V1"]],
   [["Dalle unidirectionnelle", "One-way slab"], "EN 1992", ["Dalle continue, consoles, charges localisées", "Continuous slab, cantilevers, local loads"], ["Vague V1", "Wave V1"]],
   [["Linteau", "Lintel"], "EN 1992 · EN 1996", ["Travée isolée, effet de voûte, appui sur maçonnerie", "Single span, arching effect, bearing on masonry"], ["Vague V1", "Wave V1"]],
