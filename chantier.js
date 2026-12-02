@@ -4,7 +4,7 @@
  * une paire [francais, anglais]. Charge AVANT hub.js (script classique) :
  * `renderChantier` est appelee par le routeur, une fois `EN` defini.
  */
-const CHANTIER_DATE = ["01/12/2026", "1 Dec 2026"];
+const CHANTIER_DATE = ["02/12/2026", "2 Dec 2026"];
 
 /* Etats : "ok" a jour, "prevu" changements prevus, "cours" travail en cours. */
 const CHANTIER_ETATS = {
@@ -20,6 +20,7 @@ const NON = ["Non", "No"];
 const G2_PREVUE = ["Non, prévue", "No, planned"];
 const OUI = ["Oui, bascule sans ressaisie", "Yes, switch without re-entry"];
 const RIEN = ["—", "—"];
+const OUI_TIERS = ["Oui", "Yes"];
 
 /*
  * Outils publies. Colonnes : nom, norme, etat, 2e generation, classeur Excel,
@@ -40,7 +41,8 @@ const CHANTIER_OUTILS = [
   [["Poutres continues", "Continuous beams"], "EN 1992 · EN 1993", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main (deux cas)", "Hand calculation (two cases)"], RIEN, RIEN],
   [["Colonne EC2", "EC2 column"], "EN 1992", "ok", G2_PREVUE, FAIT,
-    ["Calcul à la main (poteau 400), courbe N-M de référence figée", "Hand calculation (400 column), frozen reference N-M curve"], RIEN, RIEN],
+    ["Calcul à la main (poteau 400), courbe N-M de référence figée", "Hand calculation (400 column), frozen reference N-M curve"], OUI_TIERS,
+    ["Poteau B1 comparé à SCIA Engineer (annexe luxembourgeoise) ; branche inclinée de l'acier et pivot A (ε_ud) : fait le 02/12 ; cas chargé (second ordre) à comparer", "Column B1 compared with SCIA Engineer (Luxembourg annex); inclined steel branch and pivot A (ε_ud): done on 2 Dec; loaded case (second order) to compare"]],
   [["Poinçonnement", "Punching shear"], "EN 1992", "ok", G2_PREVUE, FAIT,
     ["Tests unitaires calculés à la main", "Hand-calculated unit tests"], NON, RIEN],
   [["Cisaillement à l'interface", "Shear at the interface"], "EN 1992", "ok", OUI, FAIT,
@@ -74,7 +76,7 @@ const CHANTIER_OUTILS = [
   [["Parois", "Embedded walls"], "EN 1997", "prevu", OUI, FAIT,
     ["Exemples publiés JRC 2013 A.6 et A.7, cas d'école (palplanches)", "Published examples JRC 2013 A.6 and A.7, textbook case (sheet piles)"],
     NON,
-    ["Type de paroi au choix : paroi moulée et pieux sécants (EC2), palplanches (EN 1993-5), blindage en béton projeté : fait le 30/11 ; blindage bois à venir", "Choice of wall type: diaphragm wall and secant piles (EC2), sheet piles (EN 1993-5), shotcrete lagging: done on 30 Nov; timber lagging to come"]],
+    ["Berlinoise : butée spatiale (DIN 4085), poussée arrêtée au fond, poussée minimale (EAB R 4), surlongueur forfaitaire ou de Lackner (EAB R 26, EAU 8.2.9), équilibre vertical sans actions variables favorables (EAB R 9) : fait le 02/12 ; comparaison GGU en cours, butée de Weißenbach et K_p plan DIN 4085 à venir ; blindage bois à venir", "Soldier-pile wall: spatial passive resistance (DIN 4085), active pressure stopped at excavation level, minimum earth pressure (EAB R 4), fixed or Lackner embedment extension (EAB R 26, EAU 8.2.9), vertical equilibrium without favourable variable actions (EAB R 9): done on 2 Dec; GGU comparison in progress, Weißenbach passive resistance and plane DIN 4085 K_p to come; timber lagging to come"]],
   [["Murs en L", "L-shaped walls"], "EN 1997 · EN 1992", "ok", OUI, FAIT,
     ["Cas d'école (talus, mur poids), cas de référence", "Textbook cases (sloping backfill, gravity wall), reference case"], RIEN,
     ["Ferraillage dessiné, diagrammes M et V, armatures en aire ou en diamètre et espacement : fait le 30/11", "Reinforcement drawing, M and V diagrams, bars as area or diameter and spacing: done on 30 Nov"]],
