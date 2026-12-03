@@ -51,7 +51,7 @@ const CHANTIER_OUTILS = [
     ["Calcul à la main (HA16, C25/30)", "Hand calculation (H16, C25/30)"], RIEN, RIEN],
   [["Enrobage et classes d'exposition", "Cover and exposure classes"], "EN 1992", "ok", G2_PREVUE, RIEN, RIEN, RIEN, RIEN],
   [["Bielle-tirant", "Strut-and-tie"], "EN 1992", "prevu", G2_PREVUE, FAIT,
-    ["3 cas d'école publiés (Darwin et al. 17.1 et 17.3, Structville), chargeables dans l'app", "3 published textbook cases (Darwin, Dolan, Nilson 17.1 and 17.3; Structville), loadable in the app"], RIEN,
+    ["4 cas d'école publiés (Darwin et al. 17.1 à 17.3, Structville), chargeables dans l'app", "4 published textbook cases (Darwin, Dolan, Nilson 17.1 to 17.3; Structville), loadable in the app"], RIEN,
     ["Solveur sans diagonales sans effort : fait le 30/11 ; exemples publiés et contrainte de nœud par face (§6.5.4) : fait le 03/12 ; champs de contraintes", "Solver without zero-force diagonals: done on 30 Nov; published examples and node stress per face (6.5.4): done on 3 Dec; stress fields"]],
   [["Armature minimale de fissuration", "Minimum crack-control reinforcement"], "EN 1992", "ok", G2_PREVUE, RIEN,
     ["Tests du hub", "Hub tests"], RIEN, RIEN],
