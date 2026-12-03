@@ -31,6 +31,7 @@ export const DEPOTS = {
   'poutres-continues': 'beam',
   'radier': 'radier',
   'plancher-mixte': 'plancher-mixte',
+  'poussees': 'poussees',
   'schema': 'schema-statique',
   'section-uls': 'section-uls',
   'sections-ec3': 'sections-ec3',

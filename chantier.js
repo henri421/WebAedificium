@@ -4,7 +4,7 @@
  * une paire [francais, anglais]. Charge AVANT hub.js (script classique) :
  * `renderChantier` est appelee par le routeur, une fois `EN` defini.
  */
-const CHANTIER_DATE = ["03/12/2026", "3 Dec 2026"];
+const CHANTIER_DATE = ["04/12/2026", "4 Dec 2026"];
 
 /* Etats : "ok" a jour, "prevu" changements prevus, "cours" travail en cours. */
 const CHANTIER_ETATS = {
@@ -77,6 +77,9 @@ const CHANTIER_OUTILS = [
   [["Pieux", "Piles"], "EN 1997", "ok", OUI, FAIT,
     ["Exemple publié JRC 2013 A.8 (pieu foré, CPT)", "Published example JRC 2013 A.8 (bored pile, CPT)"], RIEN, RIEN],
   [["Radier", "Raft"], "EN 1997", "ok", OUI, FAIT, RIEN, RIEN, RIEN],
+  [["Poussées", "Earth pressure"], "EN 1997", "prevu", OUI, FAIT,
+    ["Tests calculés à la main (Rankine, nappe, combinaisons, EAB)", "Hand-calculated tests (Rankine, water, combinations, EAB)"], NON,
+    ["Publiée le 04/12, en vérification : formes EAB relevées sur les figures à valider, compactage sans source, comparaison logicielle à faire, apps réceptrices du diagramme", "Published on 4 Dec, under review: EAB shapes read from the figures to be checked, compaction without source, software comparison to do, receiving apps for the diagram"]],
   [["Parois", "Embedded walls"], "EN 1997", "prevu", OUI, FAIT,
     ["Exemples publiés JRC 2013 A.6 et A.7, cas d'école (palplanches)", "Published examples JRC 2013 A.6 and A.7, textbook case (sheet piles)"],
     NON,
@@ -96,7 +99,6 @@ const CHANTIER_PREVUES = [
   [["Dalle unidirectionnelle", "One-way slab"], "EN 1992", ["Dalle continue, consoles, charges localisées", "Continuous slab, cantilevers, local loads"], ["Vague V1", "Wave V1"]],
   [["Linteau", "Lintel"], "EN 1992 · EN 1996", ["Travée isolée, effet de voûte, appui sur maçonnerie", "Single span, arching effect, bearing on masonry"], ["Vague V1", "Wave V1"]],
   [["Semelle en béton armé", "RC footing"], "EN 1992", ["Flexion, poinçonnement et tranchant de la semelle", "Bending, punching and shear of the footing"], ["Vague V1", "Wave V1"]],
-  [["Poussées", "Earth pressure"], "EN 1997", ["Rankine, Coulomb, Culmann, surcharges", "Rankine, Coulomb, Culmann, surcharges"], ["Vague V1 (moteur commun déjà dans sol-ec7)", "Wave V1 (shared engine already in sol-ec7)"]],
   [["Voile", "Wall"], "EN 1992", ["Voile armé ou non armé, flambement", "Reinforced or plain wall, buckling"], ["Vague V1", "Wave V1"]],
   [["Tirants de paroi", "Wall anchors"], "EN 1997", ["Tirants d'ancrage d'une paroi", "Ground anchors of a retaining wall"], ["Fiche prête (avec le clouage)", "Card ready (with soil nailing)"]],
   [["Clouage des sols", "Soil nailing"], "EN 1997", ["Clous et tirants d'ancrage", "Nails and ground anchors"], ["Fiche prête", "Card ready"]],
