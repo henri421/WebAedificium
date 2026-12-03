@@ -61,13 +61,14 @@ const OUTILS_EXTERNES = {
   parois:       "https://henri421.github.io/parois/",
   silo:         "https://henri421.github.io/silo/",
   enrobage:     "https://henri421.github.io/Cnom/",
+  plancherMixte:"https://henri421.github.io/plancher-mixte/",
 };
 /*
  * Outils qui ont une version anglaise, dans leur sous-dossier `en/`. Les
  * autres restent en francais : la page anglaise y renvoie quand meme, en le
  * signalant.
  */
-const AVEC_ANGLAIS = new Set(["sectionUls","stm","poinconnement","assemblages","poutres","climat","ancrages","colonne","sectionsEc3","combinaisons","interface","equilibre","mur","semelles","talus","renforce","pieux","radier","maconnerie","parois","silo"]);
+const AVEC_ANGLAIS = new Set(["sectionUls","stm","poinconnement","assemblages","poutres","climat","ancrages","colonne","sectionsEc3","combinaisons","interface","equilibre","mur","semelles","talus","renforce","pieux","radier","maconnerie","parois","silo","plancherMixte"]);
 const adresse = cle => (EN && AVEC_ANGLAIS.has(cle) ? OUTILS_EXTERNES[cle] + "en/" : OUTILS_EXTERNES[cle]);
 
 /*
@@ -101,6 +102,9 @@ const GROUPES = [
   { id:"en1993", num:"EN 1993", titre:T("Acier","Steel"), note:T("Profils laminés, reconstitués et creux ; assemblages.","Rolled, welded and hollow sections; joints."), outils:[
       {"nom": T("Sections acier","Steel sections"), "court": T("Classes, résistances, instabilités","Classes, resistances, buckling"), "href": adresse("sectionsEc3"), "icone": "icones/sectionsEc3.svg", "long": T("Profils IPE, HEA, HEB, PRS et tubes (EN 1993-1-1) : propriétés recalculées, classification sous la sollicitation réelle, sections efficaces de classe 4, résistances, flambement, déversement (M<sub>cr</sub> hors norme signalé) et flexion composée.","IPE, HEA, HEB, welded and hollow sections (EN 1993-1-1): recalculated properties, classification under the actual action effects, class 4 effective sections, resistances, flexural buckling, lateral-torsional buckling (M<sub>cr</sub> outside the code, flagged) and combined bending and axial force.")},
       {"nom": T("Assemblages soudés et boulonnés","Welded and bolted joints"), "court": T("Soudures, platines, éclissages","Welds, plates, splices"), "href": adresse("assemblages"), "icone": "icones/assemblages.svg", "long": T("Cordons d'angle et pénétrations (EN 1993-1-8 &sect;4.5) : tête d'ancrage de tirant sur béton ou sur lierne, té, cruciforme, angle, recouvrement, profilé sur platine. Éclissage boulonné (&sect;3.4 à &sect;3.10) : cisaillement, pression diamétrale, groupe, section nette, cisaillement de bloc. Arrachement lamellaire, dispositions constructives.","Fillet and penetration welds (EN 1993-1-8, 4.5): tie anchor head on concrete or on a waler, tee, cruciform, corner, lap, section on end plate. Bolted splice (3.4 to 3.10): shear, bearing, bolt group, net section, block tearing. Lamellar tearing, detailing.")}
+  ]},
+  { id:"en1994", num:"EN 1994", titre:T("Mixte acier-béton","Composite steel and concrete"), note:T("Poutres mixtes de plancher.","Composite floor beams."), outils:[
+      {"nom": T("Poutre mixte","Composite beam"), "court": T("Connexion partielle, construction, ELS","Partial connection, construction, SLS"), "href": adresse("plancherMixte"), "icone": "icones/plancherMixte.svg", "long": T("Poutre mixte isostatique, dalle pleine ou sur bac collaborant (EN 1994-1-1) : largeur efficace, moment plastique, goujons à tête et connexion partielle, tranchant, cisaillement longitudinal, phase de construction non étayée (déversement de l'acier seul) et ELS (flèche, fréquence propre). Coupe avec diagrammes de contraintes plastique et élastique.","Simply supported composite beam, solid slab or composite decking (EN 1994-1-1): effective width, plastic moment, headed studs and partial connection, shear, longitudinal shear, unpropped construction stage (lateral-torsional buckling of the steel alone) and SLS (deflection, natural frequency). Section with plastic and elastic stress diagrams.")}
   ]},
   { id:"en1996", num:"EN 1996", titre:T("Maçonnerie","Masonry"), note:T("Maçonnerie non armée.","Unreinforced masonry."), outils:[
       {"nom": T("Regards en maçonnerie","Masonry manholes"), "court": T("Regards enterrés sous trafic","Buried manholes under traffic"), "href": adresse("regard"), "fr": true, "icone": "icones/regard.svg", "long": T("Murs de regards enterrés en maçonnerie non armée sous poussée des terres et trafic (SLW 60, LM1 ou charge saisie) : prédimensionnement EN 1996-3, bande verticale, méthode complète EN 1996-1-1 (compression, flexion, voûte horizontale, charge concentrée, cisaillement, soulèvement). Tables normatives pré-remplies, à vérifier.","Walls of buried manholes in unreinforced masonry under earth pressure and traffic (SLW 60, LM1 or entered load): EN 1996-3 preliminary design, vertical strip, full EN 1996-1-1 method (compression, bending, horizontal arching, concentrated load, shear, uplift). Code tables pre-filled, to be checked.")},

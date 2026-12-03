@@ -60,6 +60,9 @@ const CHANTIER_OUTILS = [
     ["M_cr selon le cas de chargement, les appuis dans le plan (encastrée, console) et les conditions d'extrémité (k, k_w), par éléments finis validés sur des solutions exactes : fait le 01/12", "M_cr from the load case, in-plane supports (fixed, cantilever) and end conditions (k, k_w), by finite elements checked against exact solutions: done on 1 Dec"]],
   [["Assemblages soudés et boulonnés", "Welded and bolted joints"], "EN 1993", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main (cas de cours)", "Hand calculation (course cases)"], RIEN, RIEN],
+  [["Poutre mixte", "Composite beam"], "EN 1994", "prevu", G2_PREVUE, FAIT,
+    ["Tests de chaque vérification contre le noyau", "Tests of each check against the core"], NON,
+    ["Exemple publié à comparer ; application publiée le 03/12", "Published example to compare; application published on 3 Dec"]],
   [["Regards en maçonnerie", "Masonry manholes"], "EN 1996", "ok", G2_PREVUE, RIEN, RIEN, RIEN, RIEN],
   [["Murs en maçonnerie", "Masonry walls"], "EN 1996", "ok", G2_PREVUE, FAIT,
     ["Tests unitaires calculés à la main", "Hand-calculated unit tests"], NON, RIEN],
@@ -89,7 +92,6 @@ const CHANTIER_OUTILS = [
 /* Apps prevues, pas encore construites. Colonnes : nom, norme, contenu, ou en est-on. */
 const CHANTIER_PREVUES = [
   [["Bois", "Timber"], "EN 1995", ["Éléments, puis assemblages", "Members, then joints"], ["Fiche prête (priorité 1)", "Card ready (priority 1)"]],
-  [["Plancher mixte", "Composite floor"], "EN 1994", ["Poutre acier et dalle béton armé : acier, béton, connecteurs, effort de transfert, diagrammes de contraintes", "Steel beam and RC slab: steel, concrete, connectors, transfer force, stress diagrams"], ["Noyau terminé (largeur efficace, moment plastique, goujons, connexion partielle, bac collaborant, cisaillement longitudinal, ELS, phase de construction) ; application à faire", "Core done (effective width, plastic moment, studs, partial connection, composite decking, longitudinal shear, SLS, construction stage); application to do"]],
   [["Charges", "Loads"], "EN 1991", ["Compositions de charges surfaciques, linéiques et ponctuelles", "Area, line and point load build-ups"], ["Vague V1", "Wave V1"]],
   [["Dalle unidirectionnelle", "One-way slab"], "EN 1992", ["Dalle continue, consoles, charges localisées", "Continuous slab, cantilevers, local loads"], ["Vague V1", "Wave V1"]],
   [["Linteau", "Lintel"], "EN 1992 · EN 1996", ["Travée isolée, effet de voûte, appui sur maçonnerie", "Single span, arching effect, bearing on masonry"], ["Vague V1", "Wave V1"]],
