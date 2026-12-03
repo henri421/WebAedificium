@@ -30,6 +30,7 @@ export const DEPOTS = {
   'poinconnement': 'poinconnement',
   'poutres-continues': 'beam',
   'radier': 'radier',
+  'plancher-mixte': 'plancher-mixte',
   'schema': 'schema-statique',
   'section-uls': 'section-uls',
   'sections-ec3': 'sections-ec3',
