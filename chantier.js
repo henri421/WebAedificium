@@ -80,7 +80,7 @@ const CHANTIER_OUTILS = [
   [["Radier", "Raft"], "EN 1997", "ok", OUI, FAIT, RIEN, RIEN, RIEN],
   [["Poussées", "Earth pressure"], "EN 1997", "prevu", OUI, FAIT,
     ["Tests calculés à la main (Rankine, nappe, combinaisons, EAB)", "Hand-calculated tests (Rankine, water, combinations, EAB)"], NON,
-    ["Publiée le 04/12, en vérification : formes EAB relevées sur les figures à valider, compactage sans source, comparaison logicielle à faire, apps réceptrices du diagramme", "Published on 4 Dec, under review: EAB shapes read from the figures to be checked, compaction without source, software comparison to do, receiving apps for the diagram"]],
+    ["Publiée le 04/12, en vérification : formes EAB relevées sur les figures à valider, compactage sans source, comparaison logicielle à faire ; poussée minimale corrigée le 04/12 (surcharge avec φ_k, non drainé en contraintes effectives : EAB R 6, 4 et R 95, 3), apps réceptrices du diagramme", "Published on 4 Dec, under review: EAB shapes read from the figures to be checked, compaction without source, software comparison to do; minimum earth pressure corrected on 4 Dec (surcharge with φ_k, undrained in effective stresses: EAB R 6, 4 and R 95, 3), receiving apps for the diagram"]],
   [["Parois", "Embedded walls"], "EN 1997", "prevu", OUI, FAIT,
     ["Exemples publiés JRC 2013 A.6 et A.7, cas d'école (palplanches)", "Published examples JRC 2013 A.6 and A.7, textbook case (sheet piles)"],
     NON,
