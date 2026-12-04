@@ -40,6 +40,9 @@ const CHANTIER_OUTILS = [
     ["Fissuration (M_cr, états I et II, diagrammes) : fait le 30/11", "Cracking (M_cr, states I and II, diagrams): done on 30 Nov"]],
   [["Poutres continues", "Continuous beams"], "EN 1992 · EN 1993", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main (deux cas)", "Hand calculation (two cases)"], RIEN, RIEN],
+  [["Dalle", "Slab"], "EN 1992", "prevu", OUI, FAIT,
+    ["Tests calculés à la main (isostatique, deux travées, console, flèche)", "Hand-calculated tests (simply supported, two spans, cantilever, deflection)"], NON,
+    ["Publiée le 04/12, en vérification : charges localisées (largeur participante de l'annexe LU/BE) et catalogue des treillis à venir, règles 2023 de dispositions et d'ELS à lire, comparaison logicielle à faire", "Published on 4 Dec, under review: concentrated loads (effective width of the LU/BE annex) and mesh catalogue to come, 2023 detailing and SLS rules to read, software comparison to do"]],
   [["Colonne EC2", "EC2 column"], "EN 1992", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main (poteau 400), courbe N-M de référence figée", "Hand calculation (400 column), frozen reference N-M curve"], OUI_TIERS,
     ["Poteau B1 comparé à SCIA Engineer (annexe luxembourgeoise) ; branche inclinée de l'acier et pivot A (ε_ud) : fait le 02/12 ; cas chargé (second ordre) à comparer", "Column B1 compared with SCIA Engineer (Luxembourg annex); inclined steel branch and pivot A (ε_ud): done on 2 Dec; loaded case (second order) to compare"]],
@@ -97,7 +100,6 @@ const CHANTIER_OUTILS = [
 const CHANTIER_PREVUES = [
   [["Bois", "Timber"], "EN 1995", ["Éléments, puis assemblages", "Members, then joints"], ["Fiche prête (priorité 1)", "Card ready (priority 1)"]],
   [["Charges", "Loads"], "EN 1991", ["Compositions de charges surfaciques, linéiques et ponctuelles", "Area, line and point load build-ups"], ["Vague V1", "Wave V1"]],
-  [["Dalle unidirectionnelle", "One-way slab"], "EN 1992", ["Dalle continue, consoles, charges localisées", "Continuous slab, cantilevers, local loads"], ["Vague V1", "Wave V1"]],
   [["Linteau", "Lintel"], "EN 1992 · EN 1996", ["Travée isolée, effet de voûte, appui sur maçonnerie", "Single span, arching effect, bearing on masonry"], ["Vague V1", "Wave V1"]],
   [["Voile", "Wall"], "EN 1992", ["Voile armé ou non armé, flambement", "Reinforced or plain wall, buckling"], ["Vague V1", "Wave V1"]],
   [["Tirants de paroi", "Wall anchors"], "EN 1997", ["Tirants d'ancrage d'une paroi", "Ground anchors of a retaining wall"], ["Fiche prête (avec le clouage)", "Card ready (with soil nailing)"]],

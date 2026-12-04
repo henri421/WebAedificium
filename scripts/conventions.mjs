@@ -15,6 +15,7 @@ export const DEPOTS = {
   'Cnom': 'Cnom',
   'charges-climatiques': 'charges-climatiques',
   'cisaillement-interface': 'cisaillement-interface',
+  'dalle-ec2': 'dalle-ec2',
   'colonne-ec2': 'colonne_ec2',
   'combinaisons-actions': 'combinaisons-actions',
   'dispositions-constructives': 'dispositions-constructives',
