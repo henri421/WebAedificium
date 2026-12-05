@@ -4,7 +4,7 @@
  * une paire [francais, anglais]. Charge AVANT hub.js (script classique) :
  * `renderChantier` est appelee par le routeur, une fois `EN` defini.
  */
-const CHANTIER_DATE = ["04/12/2026", "4 Dec 2026"];
+const CHANTIER_DATE = ["05/12/2026", "5 Dec 2026"];
 
 /* Etats : "ok" a jour, "prevu" changements prevus, "cours" travail en cours. */
 const CHANTIER_ETATS = {
@@ -42,7 +42,7 @@ const CHANTIER_OUTILS = [
     ["Calcul à la main (deux cas)", "Hand calculation (two cases)"], RIEN, RIEN],
   [["Dalle", "Slab"], "EN 1992", "prevu", OUI, FAIT,
     ["Tests calculés à la main (isostatique, deux travées, console, flèche)", "Hand-calculated tests (simply supported, two spans, cantilever, deflection)"], NON,
-    ["Publiée le 04/12, en vérification : charges localisées (largeur participante de l'annexe LU/BE) et catalogue des treillis à venir, règles 2023 de dispositions et d'ELS à lire, comparaison logicielle à faire", "Published on 4 Dec, under review: concentrated loads (effective width of the LU/BE annex) and mesh catalogue to come, 2023 detailing and SLS rules to read, software comparison to do"]],
+    ["v0.2.0 du 05/12 : espacements et chapeaux d'extrémité 2004 corrigés (9.3.1.1(3), 9.3.1.2(2)) ; 2e génération : dispositions (tableau 12.2), limites et ouverture des fissures selon l'exposition (9.2), l/d du tableau 9.3, flèche avec E_c,eff 2023 ; l/d pour information quand la flèche est calculée. À venir : flexion ELU au profil 2023 (beton-ec2), charges localisées (largeur participante de l'annexe LU/BE, texte à fournir), catalogue des treillis, comparaison logicielle", "v0.2.0 of 5 Dec: 2004 spacings and end-support top bars corrected (9.3.1.1(3), 9.3.1.2(2)); 2nd generation: detailing (Table 12.2), crack limits and width by exposure class (9.2), l/d from Table 9.3, deflection with the 2023 E_c,eff; l/d for information where the deflection is calculated. To come: ULS bending with the 2023 profile (beton-ec2), concentrated loads (effective width of the LU/BE annex, text to be supplied), mesh catalogue, software comparison"]],
   [["Colonne EC2", "EC2 column"], "EN 1992", "ok", G2_PREVUE, FAIT,
     ["Calcul à la main (poteau 400), courbe N-M de référence figée", "Hand calculation (400 column), frozen reference N-M curve"], OUI_TIERS,
     ["Poteau B1 comparé à SCIA Engineer (annexe luxembourgeoise) ; branche inclinée de l'acier et pivot A (ε_ud) : fait le 02/12 ; cas chargé (second ordre) à comparer", "Column B1 compared with SCIA Engineer (Luxembourg annex); inclined steel branch and pivot A (ε_ud): done on 2 Dec; loaded case (second order) to compare"]],
