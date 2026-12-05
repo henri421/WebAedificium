@@ -31,6 +31,7 @@ export const DEPOTS = {
   'poinconnement': 'poinconnement',
   'poutres-continues': 'beam',
   'radier': 'radier',
+  'renforcements-composites': 'renforcements-composites',
   'plancher-mixte': 'plancher-mixte',
   'poussees': 'poussees',
   'schema': 'schema-statique',
