@@ -86,7 +86,7 @@ const CHANTIER_OUTILS = [
     ["Publiée le 04/12, en vérification : formes EAB relevées sur les figures à valider, compactage sans source, comparaison logicielle à faire ; poussée minimale corrigée le 04/12 (surcharge avec φ_k, non drainé en contraintes effectives : EAB R 6, 4 et R 95, 3), apps réceptrices du diagramme", "Published on 4 Dec, under review: EAB shapes read from the figures to be checked, compaction without source, software comparison to do; minimum earth pressure corrected on 4 Dec (surcharge with φ_k, undrained in effective stresses: EAB R 6, 4 and R 95, 3), receiving apps for the diagram"]],
   [["Renforcements composites", "Composite strengthening"], "EN 1992", "prevu", OUI, FAIT,
     ["Exemples publiés CNR-DT 200 (2004, R1, R2 ex. 1 et 3), attendus recalculés par un script indépendant", "Published CNR-DT 200 examples (2004, R1, R2 ex. 1 and 3), expected values recomputed by an independent script"], NON,
-    ["Publiée le 05/12 (flexion des poutres, annexe J) ; à venir : dalles, tranchant, recherche de variantes, confinement, FRCM", "Published on 5 Dec (beam bending, Annex J); to come: slabs, shear, search for variants, confinement, FRCM"]],
+    ["Publiée le 05/12 : flexion des poutres et des dalles, service J.9, tranchant J.8.2.3 (annexe J) ; à venir : recherche de variantes, confinement, FRCM, tranchant dans le classeur Excel", "Published on 5 Dec: beam and slab bending, service J.9, shear J.8.2.3 (Annex J); to come: search for variants, confinement, FRCM, shear in the Excel workbook"]],
   [["Parois", "Embedded walls"], "EN 1997", "prevu", OUI, FAIT,
     ["Exemples publiés JRC 2013 A.6 et A.7, cas d'école (palplanches)", "Published examples JRC 2013 A.6 and A.7, textbook case (sheet piles)"],
     NON,
