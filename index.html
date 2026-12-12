@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aedificium · Outils de calcul de structures</title>
+<link rel="stylesheet" href="./hub.css">
+</head>
+<body>
+<div class="app">
+  <div class="scrim" onclick="toggleNav(false)"></div>
+
+  <aside class="nav" id="nav">
+    <div class="brand">
+      <div class="eyebrow">Aedificium · Structures</div>
+      <div class="name">Outils de calcul</div>
+      <div class="desc">Bureau d'études · Eurocodes</div>
+    </div>
+    <nav class="menu" id="menu"></nav>
+    <div class="nav-foot">
+      Calculs exécutés localement, sans transmission de données. Eurocodes, 1<sup>re</sup> génération, valeurs recommandées.<br>
+      © 2026 henri421, tous droits réservés : usage personnel et enseignement ; usage professionnel sur autorisation (<a href="https://github.com/henri421/WebAedificium/blob/main/LICENSE">licence</a>).
+    </div>
+  </aside>
+
+  <main>
+    <div class="topbar">
+      <button class="hamb" id="hamb" aria-label="Menu" aria-controls="nav" aria-expanded="false"
+              onclick="toggleNav(!document.body.classList.contains('nav-open'))"><span></span><span></span><span></span></button>
+      <div><div class="t-eyebrow">Aedificium · Structures</div><div class="t-name">Outils de calcul</div></div>
+      <a class="barre-public" href="https://web.aedificium.workers.dev/public/" title="Version sans compte : résultats et verdicts calculés sur le serveur, note simplifiée">Version publique</a>
+      <a class="barre-langue" id="langue" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+    </div>
+    <div class="view-wrap"><div id="view"></div></div>
+  </main>
+</div>
+
+
+<script src="./asmin.js"></script>
+<script src="./chantier.js"></script>
+<script src="./hub.js"></script>
+<script type="module" src="./projets/page.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="72" fill="#f7f7f6"/>
+  <polygon points="40,232 472,232 472,288 40,288" fill="#e7eaee" stroke="#1a1a1a" stroke-width="8"/>
+  <polygon points="64,288 40,336 88,336" fill="#e7eaee" stroke="#1a1a1a" stroke-width="8"/>
+  <polygon points="256,288 232,336 280,336" fill="#e7eaee" stroke="#1a1a1a" stroke-width="8"/>
+  <polygon points="448,288 424,336 472,336" fill="#e7eaee" stroke="#1a1a1a" stroke-width="8"/>
+  <line x1="40" y1="352" x2="472" y2="352" stroke="#1a1a1a" stroke-width="8"/>
+  <line x1="176" y1="248" x2="336" y2="248" stroke="#a8442a" stroke-width="14" stroke-linecap="round"/>
+  <line x1="88" y1="274" x2="216" y2="274" stroke="#a8442a" stroke-width="14" stroke-linecap="round"/>
+  <line x1="296" y1="274" x2="424" y2="274" stroke="#a8442a" stroke-width="14" stroke-linecap="round"/>
+  <line x1="40" y1="152" x2="472" y2="152" stroke="#1a1a1a" stroke-width="8"/>
+  <line x1="120" y1="152" x2="120" y2="208" stroke="#1a1a1a" stroke-width="8"/>
+  <polygon points="108,200 132,200 120,222" fill="#1a1a1a"/>
+  <line x1="256" y1="152" x2="256" y2="208" stroke="#1a1a1a" stroke-width="8"/>
+  <polygon points="244,200 268,200 256,222" fill="#1a1a1a"/>
+  <line x1="392" y1="152" x2="392" y2="208" stroke="#1a1a1a" stroke-width="8"/>
+  <polygon points="380,200 404,200 392,222" fill="#1a1a1a"/>
+</svg>
