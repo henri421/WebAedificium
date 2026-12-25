@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="72" fill="#ffffff"/>
+  <polygon points="40,200 472,200 472,472 40,472" fill="#efe6d6"/>
+  <line x1="40" y1="200" x2="472" y2="200" stroke="#15191e" stroke-width="8"/>
+  <polygon points="72,260 232,260 232,400 72,400" fill="#e7eaee" stroke="#15191e" stroke-width="10"/>
+  <polygon points="104,292 200,292 200,368 104,368" fill="#ffffff" stroke="#15191e" stroke-width="6"/>
+  <polygon points="280,260 440,260 440,400 280,400" fill="#e7eaee" stroke="#15191e" stroke-width="10"/>
+  <polygon points="312,292 408,292 408,368 312,368" fill="#ffffff" stroke="#15191e" stroke-width="6"/>
+  <line x1="360" y1="292" x2="360" y2="368" stroke="#15191e" stroke-width="6"/>
+  <polyline points="96,120 96,160" fill="none" stroke="#2f5d8a" stroke-width="14" stroke-linecap="round"/>
+  <polyline points="152,96 152,160" fill="none" stroke="#2f5d8a" stroke-width="14" stroke-linecap="round"/>
+  <polyline points="208,132 208,160" fill="none" stroke="#2f5d8a" stroke-width="14" stroke-linecap="round"/>
+  <polyline points="304,132 304,160" fill="none" stroke="#a8442a" stroke-width="14" stroke-linecap="round"/>
+  <polyline points="360,96 360,160" fill="none" stroke="#a8442a" stroke-width="14" stroke-linecap="round"/>
+  <polyline points="416,120 416,160" fill="none" stroke="#a8442a" stroke-width="14" stroke-linecap="round"/>
+</svg>
