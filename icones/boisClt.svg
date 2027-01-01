@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="72" fill="#f7f7f6"/>
+  <g stroke="#1a1a1a" stroke-width="8">
+    <rect x="56" y="136" width="400" height="48" fill="#e7eaee"/>
+    <rect x="56" y="184" width="400" height="48" fill="#ffffff"/>
+    <rect x="56" y="232" width="400" height="48" fill="#e7eaee"/>
+    <rect x="56" y="280" width="400" height="48" fill="#ffffff"/>
+    <rect x="56" y="328" width="400" height="48" fill="#e7eaee"/>
+    <line x1="106" y1="184" x2="106" y2="232"/>
+    <line x1="156" y1="184" x2="156" y2="232"/>
+    <line x1="206" y1="184" x2="206" y2="232"/>
+    <line x1="256" y1="184" x2="256" y2="232"/>
+    <line x1="306" y1="184" x2="306" y2="232"/>
+    <line x1="356" y1="184" x2="356" y2="232"/>
+    <line x1="406" y1="184" x2="406" y2="232"/>
+    <line x1="106" y1="280" x2="106" y2="328"/>
+    <line x1="156" y1="280" x2="156" y2="328"/>
+    <line x1="206" y1="280" x2="206" y2="328"/>
+    <line x1="256" y1="280" x2="256" y2="328"/>
+    <line x1="306" y1="280" x2="306" y2="328"/>
+    <line x1="356" y1="280" x2="356" y2="328"/>
+    <line x1="406" y1="280" x2="406" y2="328"/>
+  </g>
+</svg>
